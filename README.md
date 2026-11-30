@@ -1,4 +1,4 @@
-# SnowRunner2D
+# Snow Runner 2D
 Run, jump, and perform flips all the way to the top of the mountain while dodging cars—reach the finish flag with the highest score possible! 🚩
 
 # Features
@@ -8,4 +8,4 @@ Run, jump, and perform flips all the way to the top of the mountain while dodgin
 🏆 Beat your high score!
 
 # About the project
-Snow Runner was developed using Unity as the final project for the "Video Game Development with Unity – Unity Certified User: Programmer" training program.
+Snow Runner 2D was developed using Unity as the final project for the "Video Game Development with Unity – Unity Certified User: Programmer" training program.
